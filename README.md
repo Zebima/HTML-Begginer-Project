@@ -10,8 +10,7 @@ Coffee Bros is a fictional coffee shop website that offers a unique experience f
 ### 💻 **Technologies**
 - **HTML5** - Semantic website structure
 - **CSS3** - Styling and layout
-- **Git** - Version control
-- **GitHub** - Code hosting
+
 
 ### 🎨 **Front-End Development Skills**
 
